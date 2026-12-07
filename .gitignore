@@ -1,0 +1,31 @@
+# --- Datos y secretos: NUNCA en git (NFR-01, NFR-03, ADR-011) ---
+*.pem
+*.key
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+config.toml
+
+# --- Entorno de Python ---
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# --- Herramientas ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# --- Sistema y editores ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
